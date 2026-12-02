@@ -1,0 +1,6 @@
+{
+  "name": "PisethPay - Smart Money Tracker",
+  "description": "Bilingual Khmer & English personal finance tracker with multi-currency USD/KHR support, animated glassmorphism UI, interactive analytics, and AI financial advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
